@@ -1,0 +1,436 @@
+{
+  "restaurant_name": "Zam Zam Kebab & Pizzeria Restaurant",
+  "site_title": "Zam Zam Kebab & Pizzeria Restaurant | 100% Halal Kebab, Pizza & Pakistani Cuisine in Rome",
+  "address": "Via Trionfale, 8750, 00135 Roma RM, Italy",
+  "phone": "+39 393 613 7403",
+  "email": "info@zamzamkebab.it",
+  "footer_about": "Zam Zam Kebab & Pizzeria Restaurant (Branch No. 3) is a top dining destination in Rome offering 100% Halal kebabs, fresh pizzas, burgers, biryani, and authentic flavors prepared fresh daily.",
+  "hours_weekday": "11:00 AM - 12:00 AM",
+  "hours_saturday": "11:00 AM - 12:00 AM",
+  "owner_title": "Management",
+  "owner_name": "Zam Zam Team",
+  "footer_menu_links": [
+    {
+      "label": "Fast Food",
+      "link": "menu-1.html"
+    },
+    {
+      "label": "Drink & Juice",
+      "link": "menu-1.html"
+    },
+    {
+      "label": "Chicken Pizza",
+      "link": "menu-1.html"
+    },
+    {
+      "label": "Fresh Pasta",
+      "link": "menu-1.html"
+    },
+    {
+      "label": "Full Shop",
+      "link": "shop.html"
+    }
+  ],
+  "reservation": {
+    "col1_label": "MONDAY TO THURSDAY",
+    "col2_label": "FRIDAY TO SUNDAY",
+    "lunch": {
+      "col1": "11.00",
+      "col2": "11.00"
+    },
+    "dinner": {
+      "col1": "24.00",
+      "col2": "24.00"
+    }
+  },
+  "foods": [
+    {
+      "id": "set-1",
+      "title": "Menu Patate + Burger + Drink",
+      "description": "Choice of juicy burger served with crispy golden french fries and a chilled drink.",
+      "price": "€7",
+      "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "set-2",
+      "title": "Piatto Kebab Special Combo",
+      "description": "Generous portion of freshly grilled kebab meat served with crisp salad and french fries.",
+      "price": "€7",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpXQ8O3Z3L1BfYqpCMOSsg0EkvU-Rd79SSLAFuenVvYQ&s=10"
+    },
+    {
+      "id": "set-3",
+      "title": "Pizza Kebab Special Deal",
+      "description": "Freshly baked Italian pizza topped with seasoned kebab meat, mozzarella, and special sauces.",
+      "price": "€7",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "menu": {
+    "fastFood": [
+      {
+        "id": "k1",
+        "title": "Seekh Kebab (4 PZ)",
+        "subtitle": "4 pieces of authentic grilled spiced minced meat kebabs.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "k2",
+        "title": "Kebab Medio",
+        "subtitle": "Medium size wrapped kebab with fresh salad and sauces.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "k3",
+        "title": "Kebab Grande",
+        "subtitle": "Large size wrapped kebab packed with meat, veggies, and sauces.",
+        "price": "€6",
+        "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "k4",
+        "title": "Mix Grill",
+        "subtitle": "Assorted grilled meat platter served with special herbs.",
+        "price": "€6",
+        "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "k5",
+        "title": "Piatto Kebab",
+        "subtitle": "Kebab meat platter served with french fries and salad.",
+        "price": "€7",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpXQ8O3Z3L1BfYqpCMOSsg0EkvU-Rd79SSLAFuenVvYQ&s=10"
+      }
+    ],
+    "drinkJuice": [
+      {
+        "id": "b4",
+        "title": "Menu Patate + Burger",
+        "subtitle": "Combo deal with choice of burger served with crispy french fries.",
+        "price": "€7",
+        "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "b5",
+        "title": "Menu Patate + Latina + Coca Cola",
+        "subtitle": "Full meal combo with burger, french fries, and a chilled Coca-Cola can.",
+        "price": "€7",
+        "image": "https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=800&q=80"
+      }
+    ],
+    "pizza": [
+      {
+        "id": "p1",
+        "title": "Pizza Margherita",
+        "subtitle": "Classic pizza with tomato sauce, mozzarella cheese, and fresh basil.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "p2",
+        "title": "Pizza Kebab",
+        "subtitle": "Freshly baked pizza topped with seasoned kebab meat and cheese.",
+        "price": "€7",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "p3",
+        "title": "Pizza Tonno Cipolla",
+        "subtitle": "Delicious pizza topped with tuna, onions, tomato sauce, and cheese.",
+        "price": "€7",
+        "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "p4",
+        "title": "Pizza Verdura",
+        "subtitle": "Vegetarian pizza loaded with fresh mixed vegetables and mozzarella.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "p5",
+        "title": "Pizza Rossa",
+        "subtitle": "Traditional Italian red pizza with rich tomato sauce and herbs.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "p6",
+        "title": "Pizza Special",
+        "subtitle": "Chef special pizza loaded with premium meat toppings and extra cheese.",
+        "price": "€7",
+        "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80"
+      }
+    ],
+    "pasta": [
+      {
+        "id": "b1",
+        "title": "Burger",
+        "subtitle": "Classic beef patty burger served with fresh lettuce, tomato, and sauce.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "b2",
+        "title": "Fish Burger",
+        "subtitle": "Crispy fish fillet burger with fresh greens and tartar sauce.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1521305916504-4a1121188589?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "b3",
+        "title": "Chicken Burger",
+        "subtitle": "Crispy fried chicken patty burger with lettuce and mayo.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1615297928064-24977384d0da?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "s1",
+        "title": "Biryani",
+        "subtitle": "Aromatic basmati rice cooked with authentic spices and herbs.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "s2",
+        "title": "Alette di Pollo (6 PZ)",
+        "subtitle": "6 pieces of crispy spicy fried chicken wings.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=800&q=80"
+      }
+    ],
+    "lunchDelights": [
+      {
+        "id": "ld1",
+        "title": "Piatto Kebab",
+        "subtitle": "Kebab meat platter served with french fries and salad.",
+        "price": "€7",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpXQ8O3Z3L1BfYqpCMOSsg0EkvU-Rd79SSLAFuenVvYQ&s=10"
+      },
+      {
+        "id": "ld2",
+        "title": "Alette di Pollo (6 PZ)",
+        "subtitle": "6 pieces of crispy spicy fried chicken wings.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "ld3",
+        "title": "Chicken Burger",
+        "subtitle": "Crispy fried chicken patty burger with lettuce and mayo.",
+        "price": "€5",
+        "image": "https://images.unsplash.com/photo-1615297928064-24977384d0da?auto=format&fit=crop&w=800&q=80"
+      }
+    ],
+    "dinnerDelights": [
+      {
+        "id": "dd1",
+        "title": "Mix Grill",
+        "subtitle": "Assorted grilled meat platter served with special herbs.",
+        "price": "€6",
+        "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "dd2",
+        "title": "Pizza Kebab",
+        "subtitle": "Freshly baked pizza topped with seasoned kebab meat and cheese.",
+        "price": "€7",
+        "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        "id": "dd3",
+        "title": "Pizza Special",
+        "subtitle": "Chef special pizza loaded with premium meat toppings and extra cheese.",
+        "price": "€7",
+        "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80"
+      }
+    ]
+  },
+  "shopItems": [
+    {
+      "id": "s1",
+      "title": "Kebab Grande",
+      "description": "Large size rolled wrap kebab tightly packed with tender seasoned meat, fresh crispy salad, and signature sauce.",
+      "price": "€6",
+      "image": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "s2",
+      "title": "Pizza Margherita",
+      "description": "Traditional Italian pizza topped with authentic rich tomato sauce, melted mozzarella cheese, and fresh basil.",
+      "price": "€5",
+      "image": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "s3",
+      "title": "Piatto Kebab",
+      "description": "Delicious kebab meat platter served generously alongside golden crispy french fries and fresh side salad.",
+      "price": "€7",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpXQ8O3Z3L1BfYqpCMOSsg0EkvU-Rd79SSLAFuenVvYQ&s=10"
+    },
+    {
+      "id": "s4",
+      "title": "Pizza Kebab",
+      "description": "Freshly stone-baked pizza loaded with savory sliced kebab meat, melted cheese, and drizzled sauces.",
+      "price": "€7",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "s5",
+      "title": "Mix Grill",
+      "description": "Sizzling mixed grill platter featuring an assortment of expertly spiced and roasted meats.",
+      "price": "€6",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "s6",
+      "title": "Chicken Burger",
+      "description": "Juicy and crispy fried chicken patty with lettuce, mayonnaise, served in a toasted soft bun.",
+      "price": "€5",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "s7",
+      "title": "Alette di Pollo (6 PZ)",
+      "description": "6 pieces of perfectly seasoned, golden crispy, and spicy fried chicken wings.",
+      "price": "€5",
+      "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "s8",
+      "title": "Biryani",
+      "description": "Fragrant and aromatic basmati rice cooked to perfection with traditional spices and tender pieces.",
+      "price": "€5",
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "chefs": [
+    {
+      "id": "ralph-edwards",
+      "image": "assets/img/chef-1.jpg",
+      "name": "Ralph Edwards",
+      "subtitle": "Sr. Chef"
+    },
+    {
+      "id": "devon-lane",
+      "image": "assets/img/chef-2.jpg",
+      "name": "Devon Lane",
+      "subtitle": "Team Leader"
+    },
+    {
+      "id": "marvin-mckinney",
+      "image": "assets/img/chef-3.jpg",
+      "name": "Marvin McKinney",
+      "subtitle": "Sous Chef"
+    },
+    {
+      "id": "ahmed-khan",
+      "image": "assets/img/chef-1.jpg",
+      "name": "Ahmed Khan",
+      "subtitle": "Head Chef"
+    },
+    {
+      "id": "bilal-ahmed",
+      "image": "assets/img/chef-2.jpg",
+      "name": "Bilal Ahmed",
+      "subtitle": "Pastry Chef"
+    },
+    {
+      "id": "usman-tariq",
+      "image": "assets/img/chef-3.jpg",
+      "name": "Usman Tariq",
+      "subtitle": "Grill Chef"
+    }
+  ],
+  "gallery": [
+    "assets/img/gallery-item-1.jpg",
+    "assets/img/gallery-food-1.jpg",
+    "assets/img/gallery-item-3.jpg",
+    "assets/img/gallery-item-4.jpg",
+    "assets/img/gallery-item-5.jpg"
+  ],
+  "faqs": [
+    {
+      "id": "do-you-accept-table-reservations",
+      "question": "Do you accept table reservations?",
+      "answer": "Yes, you can book a table for dine-in or call us directly at +39 393 613 7403 to reserve a spot for your preferred date and time.",
+      "open": false
+    },
+    {
+      "id": "do-you-offer-takeaway-or-home-delivery",
+      "question": "Do you offer takeaway or home delivery?",
+      "answer": "Yes, we offer dine-in, takeaway, and home delivery services for all our kebabs, pizzas, burgers, biryani, and sides. Call us or order directly to get your food delivered.",
+      "open": true
+    },
+    {
+      "id": "what-are-your-opening-hours",
+      "question": "What are your opening hours?",
+      "answer": "We are open every day from Monday to Sunday, 11:00 AM to 12:00 AM midnight!",
+      "open": false
+    },
+    {
+      "id": "is-your-food-100-halal",
+      "question": "Is all your food 100% Halal?",
+      "answer": "Yes! All our meat items, kebabs, pizzas, burgers, and sides are prepared using 100% certified Halal ingredients.",
+      "open": false
+    },
+    {
+      "id": "can-i-book-the-restaurant-for-private-events-or-group-dinners",
+      "question": "Can I book the restaurant for private events or group dinners?",
+      "answer": "Yes, we welcome group dinners and small gatherings. Please contact us directly at +39 393 613 7403 with your details to make arrangements.",
+      "open": false
+    }
+  ],
+  "about": {
+    "heading": "Serving Authentic 100% Halal Kebabs, Pizzas & Pakistani Dishes in Rome",
+    "description": "At Zam Zam Kebab & Pizzeria (Branch No. 3), every dish is prepared with fresh ingredients, expert skills, and 100% Halal recipes to bring you a delicious and warm dining experience in Rome.",
+    "features": [
+      {
+        "icon": "flaticon-quality",
+        "title": "100% Halal & Fresh Ingredients",
+        "description": "Every meal is prepared fresh using authentic recipes, high-quality spices, and certified 100% Halal meats."
+      },
+      {
+        "icon": "flaticon-chef",
+        "title": "Expert Chefs & Quick Service",
+        "description": "Our skilled kitchen team and friendly staff work hard to bring warm hospitality, delicious flavors, and fast delivery to your table."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "id": "raheel-shafqat",
+      "image": "assets/img/review-raheel.png",
+      "rating": 5,
+      "text": "Great place for takeout with delicious food! The food quality, service, and atmosphere were all top-notch. Highly recommended for quick and tasty takeaway.",
+      "name": "Raheel Shafqat",
+      "role": "Local Guide"
+    },
+    {
+      "id": "s-d",
+      "image": "assets/img/review-sd.png",
+      "rating": 5,
+      "text": "Very good food and nice and clean guys!",
+      "name": "S D",
+      "role": "Customer"
+    }
+  ],
+  "aboutGallery": [
+    "assets/img/gallery-img-1.jpg",
+    "assets/img/gallery-img-2.jpg",
+    "assets/img/gallery-img-3.jpg",
+    "assets/img/gallery-img-4.jpg",
+    "assets/img/gallery-img-5.jpg"
+  ],
+  "logo": "assets/img/logo1.png",
+  "social_links": {
+    "facebook": "https://web.facebook.com/profile.php?id=61595072455429&rdid=GZHdbySMXzjYbj8B&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F18TcqLqxH5%2F%3F_rdc%3D1%26_rdr#",
+    "tiktok": "https://www.tiktok.com/@zamzamkebabpizza?_r=1&_t=ZN-9ADUvcgpuuU",
+    "linkedin": "#",
+    "instagram": "#",
+    "youtube": "#"
+  },
+  "video_url": "https://www.youtube.com/watch?v=9No-FiEInLA"
+}

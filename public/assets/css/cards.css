@@ -1,0 +1,246 @@
+/* ---------------------------------------------------------------------------
+   Card equalisation.
+
+   Loaded after style.css. The template sizes every card to its own content, so
+   a longer title or description makes one card taller than its neighbours.
+   These rules make each card in a row or slider the same height, keep every
+   title on a single line and every description on a fixed number of lines,
+   and cut the overflow with an ellipsis.
+
+   Nothing here changes colour, spacing, radius or typography: only how the
+   boxes stretch and how long text is clipped.
+--------------------------------------------------------------------------- */
+
+/* shared helpers ---------------------------------------------------------- */
+.ul-clamp-1,
+.ul-food-title,
+.ul-menu-item-title,
+.ul-menu-item-sub-title,
+.ul-chef-card-title,
+.ul-service-title {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.ul-clamp-2,
+.ul-food-sub-title,
+.ul-chef-card-subtitle {
+  display: -webkit-box;
+  display: box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  overflow: hidden;
+}
+
+.ul-clamp-3,
+.ul-about-list-item-descr,
+.ul-service-descr,
+.ul-inner-testimony-text {
+  display: -webkit-box;
+  display: box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  overflow: hidden;
+}
+
+/* food cards: homepage slider and shop grid ------------------------------- */
+.ul-foods-slider .swiper-wrapper {
+  align-items: stretch;
+}
+
+.ul-foods-slider .swiper-slide {
+  height: auto;
+  display: flex;
+}
+
+.ul-foods-slider .swiper-slide > .ul-food,
+.ul-foods-shop .row > .col > .ul-food {
+  flex: 1 1 auto;
+  width: 100%;
+}
+
+.ul-foods-shop .row > .col {
+  display: flex;
+}
+
+.ul-food {
+  display: flex;
+  flex-direction: column;
+}
+
+.ul-food-txt {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+/* price and rating stay pinned to the bottom of every card */
+.ul-food-bottom {
+  margin-top: auto;
+}
+
+/* menu rows: homepage tabs, menu-1 tabs, menu-2 lists --------------------- */
+.ul-menus-tab-navs ~ .tabs .row > .col,
+.ul-inner-menu .row > .col,
+#lunch-delights-list > .col,
+#dinner-delights-list > .col {
+  display: flex;
+}
+
+.ul-menu-item {
+  flex: 1 1 auto;
+  width: 100%;
+}
+
+/* the title must be allowed to shrink before the ellipsis can appear */
+.ul-menu-item-txt,
+.ul-menu-item-txt .left,
+.ul-menu-item-txt .bottom {
+  min-width: 0;
+}
+
+/* chef cards -------------------------------------------------------------- */
+.ul-chef-row > .col {
+  display: flex;
+}
+
+.ul-chef-card {
+  flex: 1 1 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.ul-chef-card-img {
+  flex: 1 1 auto;
+}
+
+/* service cards ----------------------------------------------------------- */
+.ul-services .row > .col {
+  display: flex;
+}
+
+.ul-service {
+  flex: 1 1 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* testimonial cards ------------------------------------------------------- */
+#testimonials-list > .col {
+  display: flex;
+}
+
+#testimonials-list > .col > .ul-inner-testimony {
+  flex: 1 1 auto;
+  width: 100%;
+  /* the template centres the row, which stops the text column from filling
+     the card and leaves the names at different heights */
+  align-items: stretch;
+}
+
+#testimonials-list .ul-inner-testimony-img {
+  display: flex;
+  align-items: center;
+}
+
+.ul-inner-testimony-content {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* name, role and the quote mark line up across cards */
+.ul-inner-testimony-bottom {
+  margin-top: auto;
+}
+
+/* about page feature rows (the list is a flex row, so the two sit together) */
+.ul-about-list-item {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* these headings are long and the column is narrow, so one line would cut
+   them mid-word; two clamped lines still keep both features the same height */
+.ul-about-list-item-title {
+  display: -webkit-box;
+  display: box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.ul-about-list-item .txt {
+  min-width: 0;
+}
+
+/* homepage and about testimonial reviewer strip ---------------------------
+   The template only gives this slider a max-width. Inside its flex row that
+   leaves the width to the content, so Swiper sizes the slides from a collapsed
+   box and the reviewer photos come out as dots. Giving it the same percentage
+   as a real basis restores the avatars at the intended size.                */
+.ul-testimonial-txt .bottom > .ul-testimonial-reviewer-slider {
+  flex: 0 0 42.1%;
+  width: 42.1%;
+}
+
+@media screen and (max-width: 479px) {
+  .ul-testimonial-txt .bottom > .ul-testimonial-reviewer-slider {
+    flex-basis: 70%;
+    width: 70%;
+  }
+}
+
+.ul-inner-testimonial .ul-testimonial-txt .bottom > .ul-testimonial-reviewer-slider {
+  flex-basis: 31.1%;
+  width: 31.1%;
+}
+
+@media screen and (max-width: 1599px) {
+  .ul-inner-testimonial .ul-testimonial-txt .bottom > .ul-testimonial-reviewer-slider {
+    flex-basis: 41.1%;
+    width: 41.1%;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .ul-inner-testimonial .ul-testimonial-txt .bottom > .ul-testimonial-reviewer-slider {
+    flex-basis: 48.1%;
+    width: 48.1%;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .ul-inner-testimonial .ul-testimonial-txt .bottom > .ul-testimonial-reviewer-slider {
+    flex-basis: 31.1%;
+    width: 31.1%;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .ul-inner-testimonial .ul-testimonial-txt .bottom > .ul-testimonial-reviewer-slider {
+    flex-basis: 48.1%;
+    width: 48.1%;
+  }
+}
+
+/* shop-details reviews ---------------------------------------------------- */
+.ul-shop-details-review-reviewer-img img {
+  width: clamp(60px, 4.2vw, 80px);
+  aspect-ratio: 1/1;
+  border-radius: 999px;
+  object-fit: cover;
+}
